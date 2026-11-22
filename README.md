@@ -14,10 +14,10 @@
 
 ## About me
 
-- 🎓 **B.Sc. Industrial Engineering & Management**, Ben-Gurion University of the Negev (2025–2029)
-- 💡 **Real-world projects:** two AI tools for an architectural lighting design studio, built with the designer who will use them.
-- ✈️ **Former Israeli Air Force Air Operations Control Officer**. Real-time decisions, high-stakes coordination, systems thinking.
-- 🤖 I work with an **AI-assisted development workflow** (Claude Code). I define the problem, make the main decisions and check the results; Claude writes the code.
+- **B.Sc. Industrial Engineering & Management**, Ben-Gurion University of the Negev (2025–2029)
+- **Real-world projects:** two AI tools for an architectural lighting design studio, built with the designer who will use them.
+- **Former Israeli Air Force Air Operations Control Officer**. Real-time decisions, high-stakes coordination, systems thinking.
+- I work with an **AI-assisted development workflow** (Claude Code). I define the problem, make the main decisions and check the results; Claude writes the code.
 
 ## Featured projects
 
