@@ -15,47 +15,31 @@
 ## About me
 
 - **B.Sc. Industrial Engineering & Management**, Ben-Gurion University of the Negev (2025–2029)
-- **Real-world projects:** two AI tools for an architectural lighting design studio, built with the designer who will use them.
-- **Former Israeli Air Force Air Operations Control Officer**. Real-time decisions, high-stakes coordination, systems thinking.
+- **Israeli Air Force Air Operations Control Officer** (reserve duty). Real-time decisions, high-stakes coordination, systems thinking.
 - I work with an **AI-assisted development workflow** (Claude Code). I define the problem, make the main decisions and check the results; Claude writes the code.
-
-## Featured projects
-
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **Lighting Schedule Automation** | Turns manufacturer PDFs into lighting schedules in the studio's fixed Excel format, reuses 266 fixtures from past projects, and flags anything unclear for a person to check. | Python · Excel automation · Claude Skills | [Code](https://github.com/guyavron/lighting-schedule-automation) |
-| **Lighting Deck Generator** | Turns a CAD lighting plan (DXF) into an editable PowerPoint deck in the studio's style: mark the rooms, choose what is lit, pick photos from a tagged library. The glow copies the studio's own Photoshop files. Built for a task the team estimates at 5–9 hours per deck. | Python · FastAPI · Vanilla JS | [Code](https://github.com/guyavron/lighting-deck-generator) |
-| **Forge** | Fitness & nutrition app that installs on a phone from the browser: targets calculated from body stats, meal logging from a photo with AI, lift progress tracking and sleep. Each user sees only their own data, enforced by the database. | React · TypeScript · Supabase · Vercel · Gemini API | [Live](https://forge-pwa-mauve.vercel.app/) · [Code](https://github.com/guyavron/forge-pwa) |
-| **GradeWise** | Hebrew/RTL GPA calculator built for Israeli grading rules (protective "Magen" exams, pass/fail courses) that recommends which courses to mark as pass/fail to raise the average, and imports grades from a screenshot. Shared with classmates and friends. | JavaScript · Tailwind · GitHub Pages | [Live](https://guyavron.github.io/gradewise/) · [Code](https://github.com/guyavron/gradewise) |
-
-## Technologies in my projects
-
-**Languages**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-
-**Frontend & backend**<br/>
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-
-**AI & automation**<br/>
-![Claude](https://img.shields.io/badge/Claude_Code_&_Skills-D97757?style=flat&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-
-**Tools & deployment**<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
 ## What I'm looking for
 
-Student positions in **AI & automation**, **data & operations** and **process improvement**, where engineering thinking meets real business workflows.
+A student role where engineering thinking meets real business workflows:<br/>
+**Operations & Process Improvement** · **AI & Automation** · **Data & Analytics** · **Project Coordination**
+
+## Featured projects
+
+**Real-world work:** two AI tools for an architectural lighting design studio, built together with the team that uses them.
+
+| Project | What it does | Built for | Stack | Links |
+|---|---|---|---|---|
+| **Lighting Schedule Automation** | Turns manufacturer PDFs into lighting schedules in the studio's fixed Excel format, reuses 266 fixtures from past projects, and flags anything unclear for a person to check, so nothing is guessed. | The studio's design team | Python · Excel automation · Claude Skills | [Code](https://github.com/guyavron/lighting-schedule-automation) |
+| **Lighting Deck Generator** | Turns a CAD lighting plan (DXF) into an editable PowerPoint deck in the studio's style: mark the rooms, choose what is lit, pick photos from a tagged library. The glow copies the studio's own Photoshop files. Built for a task the team estimates at 5–9 hours per deck. | The studio's design team | Python · FastAPI · Vanilla JS | [Code](https://github.com/guyavron/lighting-deck-generator) |
+| **Forge** | Fitness & nutrition app that installs on a phone from the browser: targets calculated from body stats, meal logging from a photo with AI, lift progress tracking and sleep. Each user sees only their own data, enforced by the database. Live demo, no sign-up. | Personal use | React · TypeScript · Supabase · Vercel · Gemini API | [Live](https://forge-pwa-mauve.vercel.app/) · [Code](https://github.com/guyavron/forge-pwa) |
+| **GradeWise** | Hebrew/RTL GPA calculator built for Israeli grading rules (protective "Magen" exams, pass/fail courses) that recommends which courses to mark as pass/fail to raise the average, and imports grades from a screenshot. No sign-up. | Classmates & friends | JavaScript · Tailwind · GitHub Pages | [Live](https://guyavron.github.io/gradewise/) · [Code](https://github.com/guyavron/gradewise) |
+
+## Why I built them
+
+- **Lighting Schedule** – the team spent 1–4 hours per schedule copying data from PDFs by hand: rule-based work, perfect for automation.
+- **Lighting Deck** – client decks took 5–9 hours each; I wanted designers to spend that time on design, not slides.
+- **Forge** – I wanted nutrition, training and sleep in one place instead of three apps.
+- **GradeWise** – built for myself and fellow students: shows which courses to take as pass/fail to raise the average the most, which matters for scholarships and student exchange.
 
 ---
 
